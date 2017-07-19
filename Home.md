@@ -1,5 +1,5 @@
 Welcome to the gradient-string wiki!
 
-Advanced gradients
-- custom stops
-- color interpolation
+Check out the following wiki pages:
+
+[Advanced gradients](https://github.com/bokub/gradient-string/wiki/Advanced-gradients)
