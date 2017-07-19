@@ -1,0 +1,2 @@
+- Custom stops
+- Color interpolation
