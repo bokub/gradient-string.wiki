@@ -43,7 +43,7 @@ Because hue can be considered as a circle, there are two ways to go from a color
 Defaults to `short`. Case insensitive
 
 ### Example
-
+#### Code
 ```javascript
 const redToGreen = gradient('red', 'green');
 const str = '■'.repeat(48);
@@ -57,5 +57,5 @@ console.log(redToGreen(str, {interpolation: 'hsv'}));
 // Long HSV gradient: red -> magenta -> blue -> cyan -> green
 console.log(redToGreen(str, {interpolation: 'hsv', hsvSpin: 'long'}));
 ```
-
-
+#### Result
+![Example result](http://i.imgur.com/plQAN2Q.png)
