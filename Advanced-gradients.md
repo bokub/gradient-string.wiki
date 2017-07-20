@@ -44,3 +44,18 @@ Defaults to `short`. Case insensitive
 
 ### Example
 
+```javascript
+const redToGreen = gradient('red', 'green');
+const str = '■'.repeat(48);
+
+// Standard RGB gradient
+console.log(redToGreen(str)); 
+
+// Short HSV gradient: red -> yellow -> green
+console.log(redToGreen(str, {interpolation: 'hsv'}));
+
+// Long HSV gradient: red -> magenta -> blue -> cyan -> green
+console.log(redToGreen(str, {interpolation: 'hsv', hsvSpin: 'long'}));
+```
+
+
