@@ -1,4 +1,4 @@
-I this page, you'll learn how to create advanced color gradients.
+In this page, you'll learn how to create advanced color gradients.
 
 ## Custom color stops
 
